@@ -1,0 +1,292 @@
+{
+  "timestamp": "2025-10-06T09:04:12.180757",
+  "cuda_info": {
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "pytorch_version": "2.8.0+cu128",
+    "cudnn_version": 91002,
+    "device_count": 1,
+    "device": {
+      "name": "Tesla V100-SXM2-32GB",
+      "compute_capability": "7.0",
+      "multiprocessors": 80,
+      "cuda_cores": 5120,
+      "total_memory_gb": 31.73
+    }
+  },
+  "initial_state": {
+    "memory": {
+      "total_gb": 32.0,
+      "used_gb": 0.57,
+      "free_gb": 31.43,
+      "used_percent": 1.78
+    },
+    "temperature_c": 36,
+    "power_usage_w": 59.03,
+    "power_limit_w": 300.0,
+    "clocks": {
+      "graphics_mhz": 1290,
+      "sm_mhz": 1290,
+      "memory_mhz": 877
+    },
+    "utilization": {
+      "gpu_percent": 0,
+      "memory_percent": 0
+    },
+    "power_used_percent": 19.68
+  },
+  "compute_performance": {
+    "fp32": {
+      "size_512": {
+        "dtype": "fp32",
+        "matrix_size": 512,
+        "avg_time_ms": 0.0343,
+        "tflops": 7.82,
+        "gflops": 7815.86
+      },
+      "size_1024": {
+        "dtype": "fp32",
+        "matrix_size": 1024,
+        "avg_time_ms": 0.2049,
+        "tflops": 10.48,
+        "gflops": 10479.47
+      },
+      "size_2048": {
+        "dtype": "fp32",
+        "matrix_size": 2048,
+        "avg_time_ms": 1.3691,
+        "tflops": 12.55,
+        "gflops": 12548.03
+      },
+      "size_4096": {
+        "dtype": "fp32",
+        "matrix_size": 4096,
+        "avg_time_ms": 9.9743,
+        "tflops": 13.78,
+        "gflops": 13779.29
+      }
+    },
+    "fp16": {
+      "size_512": {
+        "dtype": "fp16",
+        "matrix_size": 512,
+        "avg_time_ms": 0.0285,
+        "tflops": 9.42,
+        "gflops": 9416.09
+      },
+      "size_1024": {
+        "dtype": "fp16",
+        "matrix_size": 1024,
+        "avg_time_ms": 0.0392,
+        "tflops": 54.84,
+        "gflops": 54841.84
+      },
+      "size_2048": {
+        "dtype": "fp16",
+        "matrix_size": 2048,
+        "avg_time_ms": 0.2314,
+        "tflops": 74.25,
+        "gflops": 74248.61
+      },
+      "size_4096": {
+        "dtype": "fp16",
+        "matrix_size": 4096,
+        "avg_time_ms": 1.5293,
+        "tflops": 89.87,
+        "gflops": 89871.53
+      }
+    },
+    "peak": {
+      "fp32_tflops": 13.78,
+      "fp16_tflops": 89.87,
+      "speedup": 6.52
+    }
+  },
+  "memory_bandwidth": {
+    "128mb": {
+      "size_mb": 128,
+      "bandwidth_gbs": 330.18
+    },
+    "512mb": {
+      "size_mb": 512,
+      "bandwidth_gbs": 829.88
+    },
+    "1024mb": {
+      "size_mb": 1024,
+      "bandwidth_gbs": 832.82
+    },
+    "2048mb": {
+      "size_mb": 2048,
+      "bandwidth_gbs": 817.44
+    },
+    "peak": {
+      "measured_gbs": 832.82,
+      "theoretical_gbs": 900,
+      "efficiency_percent": 92.54
+    }
+  },
+  "mixed_precision": {
+    "iterations": 50,
+    "total_time_s": 0.055,
+    "avg_time_ms": 1.09,
+    "iterations_per_sec": 913.29
+  },
+  "thermal_analysis": {
+    "temperature": {
+      "min_c": 37,
+      "max_c": 42,
+      "avg_c": 37.7,
+      "samples": [
+        42,
+        39,
+        40,
+        39,
+        38,
+        38,
+        39,
+        38,
+        38,
+        37,
+        38,
+        37,
+        37,
+        38,
+        37,
+        37,
+        38,
+        37,
+        38,
+        37,
+        37,
+        38,
+        37,
+        38,
+        37,
+        37,
+        38,
+        37,
+        38,
+        38,
+        37,
+        38,
+        37,
+        37,
+        38,
+        37,
+        38,
+        37,
+        37,
+        38,
+        37,
+        38,
+        37,
+        37,
+        38,
+        37,
+        38,
+        37,
+        37,
+        38,
+        37,
+        38,
+        38,
+        37,
+        38,
+        37,
+        37,
+        38
+      ]
+    },
+    "power": {
+      "min_w": 178.6,
+      "max_w": 278.4,
+      "avg_w": 204.4,
+      "samples": [
+        278.404,
+        234.85,
+        246.724,
+        233.539,
+        244.282,
+        242.817,
+        242.658,
+        247.05,
+        217.913,
+        221.331,
+        213.518,
+        223.919,
+        196.555,
+        194.239,
+        202.552,
+        195.09,
+        205.485,
+        195.217,
+        196.813,
+        198.021,
+        196.324,
+        197.662,
+        179.082,
+        212.192,
+        196.324,
+        205.485,
+        186.905,
+        194.728,
+        202.419,
+        193.75,
+        196.555,
+        194.239,
+        196.684,
+        195.706,
+        204.019,
+        194.601,
+        188.006,
+        194.112,
+        194.112,
+        194.728,
+        196.324,
+        195.09,
+        200.107,
+        196.684,
+        196.684,
+        186.905,
+        195.217,
+        194.601,
+        196.067,
+        195.578,
+        178.593,
+        202.908,
+        194.239,
+        195.834,
+        196.555,
+        194.239,
+        195.09,
+        194.112
+      ]
+    },
+    "clock": {
+      "min_mhz": 1290,
+      "max_mhz": 1485,
+      "avg_mhz": 1316
+    }
+  },
+  "final_state": {
+    "memory": {
+      "total_gb": 32.0,
+      "used_gb": 15.78,
+      "free_gb": 16.22,
+      "used_percent": 49.32
+    },
+    "temperature_c": 37,
+    "power_usage_w": 59.56,
+    "power_limit_w": 300.0,
+    "clocks": {
+      "graphics_mhz": 1290,
+      "sm_mhz": 1290,
+      "memory_mhz": 877
+    },
+    "utilization": {
+      "gpu_percent": 0,
+      "memory_percent": 0
+    },
+    "power_used_percent": 19.85
+  }
+}

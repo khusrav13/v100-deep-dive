@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  v100-benchmark:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: v100-ml-benchmark:latest
+    container_name: v100-benchmark
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - CUDA_VISIBLE_DEVICES=0,1,2,3,4,5,6,7
+    volumes:
+      - ./scripts:/workspace/scripts
+      - ./notebooks:/workspace/notebooks
+      - ./results:/workspace/results
+      - ./data:/workspace/data
+    ports:
+      - "8890:8888"
+      - "6007:6006"
+    shm_size: '16gb'
+    stdin_open: true
+    tty: true
+    command: >
+      bash -c "jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --allow-root --NotebookApp.token='' --NotebookApp.password='' & bash"
