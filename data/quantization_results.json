@@ -1,0 +1,116 @@
+{
+  "device_info": {
+    "name": "Tesla V100-SXM2-32GB",
+    "compute_capability": "7.0",
+    "cuda_version": "12.8"
+  },
+  "test_config": {
+    "matrix_size": 4096,
+    "device": "cuda"
+  },
+  "precision_specs": {
+    "fp32": {
+      "name": "FP32",
+      "bits": 32,
+      "exp_bits": 8,
+      "mant_bits": 23,
+      "hardware_support": "CUDA Cores",
+      "theoretical_speedup": 1.0
+    },
+    "fp16": {
+      "name": "FP16",
+      "bits": 16,
+      "exp_bits": 5,
+      "mant_bits": 10,
+      "hardware_support": "Tensor Cores",
+      "theoretical_speedup": 2.0
+    },
+    "bf16": {
+      "name": "BF16",
+      "bits": 16,
+      "exp_bits": 8,
+      "mant_bits": 7,
+      "hardware_support": "None (FP32 fallback)",
+      "theoretical_speedup": 0.0
+    },
+    "int8": {
+      "name": "INT8",
+      "bits": 8,
+      "exp_bits": 0,
+      "mant_bits": 8,
+      "hardware_support": "Software Only",
+      "theoretical_speedup": 0.0
+    },
+    "int4": {
+      "name": "INT4",
+      "bits": 4,
+      "exp_bits": 0,
+      "mant_bits": 4,
+      "hardware_support": "Software Only",
+      "theoretical_speedup": 0.0
+    }
+  },
+  "compute_performance": {
+    "fp32": {
+      "latency_ms": 10.31214072369039,
+      "tflops": 13.327877998819137,
+      "matrix_size": 4096
+    },
+    "fp16": {
+      "latency_ms": 2.5436639599502087,
+      "tflops": 54.03188299868444,
+      "matrix_size": 4096
+    },
+    "bf16": {
+      "latency_ms": 13.746692603453994,
+      "tflops": 9.99796514235483,
+      "matrix_size": 4096,
+      "fallback_warning": "BF16 runs as FP32 on V100"
+    },
+    "int8": {
+      "latency_ms": 12.188298078253865,
+      "tflops": 11.276303926076114,
+      "matrix_size": 4096,
+      "warning": "Software quantization overhead included"
+    },
+    "int4": {
+      "latency_ms": 10.988501599058509,
+      "tflops": 12.507524545819399,
+      "matrix_size": 4096,
+      "warning": "Software quantization overhead included"
+    }
+  },
+  "precision_loss": {
+    "fp16": {
+      "mse": 4.314208723599222e-08,
+      "mae": 0.00014054100029170513,
+      "snr_db": 73.63951421348698,
+      "relative_error_pct": 0.017611953268078236
+    },
+    "bf16": {
+      "mse": 2.7572032195166685e-06,
+      "mae": 0.001123945228755474,
+      "snr_db": 55.59373542012366,
+      "relative_error_pct": 0.14084765871621044
+    },
+    "int8": {
+      "mse": 0.0001427163660991937,
+      "mae": 0.010344671085476875,
+      "snr_db": 38.45383986632267,
+      "relative_error_pct": 1.2963467127237456
+    },
+    "int4": {
+      "mse": 0.04699477553367615,
+      "mae": 0.18773600459098816,
+      "snr_db": 13.278084894344902,
+      "relative_error_pct": 23.526214647181163
+    }
+  },
+  "memory_footprint": {
+    "fp32": 64.0,
+    "fp16": 32.0,
+    "bf16": 32.0,
+    "int8": 16.0,
+    "int4": 8.0
+  }
+}
