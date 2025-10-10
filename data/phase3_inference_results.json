@@ -1,0 +1,349 @@
+{
+  "metadata": {
+    "timestamp": "2025-10-10T16:52:10.373855",
+    "model_name": "unsloth/gemma-3-1b-it",
+    "gpu": "Tesla V100-SXM2-32GB",
+    "dtype": "torch.float16"
+  },
+  "latency_tests": [
+    {
+      "input_tokens": 30,
+      "output_tokens": 50,
+      "total_time": 3.2739053713157773,
+      "tokens_per_second": 15.272280145319252,
+      "time_per_token": 0.06547810742631555,
+      "memory_before_gb": 1.8703951835632324,
+      "memory_after_gb": 1.8723549842834473,
+      "memory_peak_gb": 1.874803066253662,
+      "kv_cache_estimate_gb": 0.0044078826904296875,
+      "prompt_target_length": 32,
+      "generation_target_length": 50
+    },
+    {
+      "input_tokens": 30,
+      "output_tokens": 100,
+      "total_time": 6.515194507781416,
+      "tokens_per_second": 15.348735925008086,
+      "time_per_token": 0.06515194507781416,
+      "memory_before_gb": 1.8703951835632324,
+      "memory_after_gb": 1.8735952377319336,
+      "memory_peak_gb": 1.8763208389282227,
+      "kv_cache_estimate_gb": 0.005925655364990234,
+      "prompt_target_length": 32,
+      "generation_target_length": 100
+    },
+    {
+      "input_tokens": 30,
+      "output_tokens": 200,
+      "total_time": 12.996917971875519,
+      "tokens_per_second": 15.388263620097236,
+      "time_per_token": 0.06498458985937759,
+      "memory_before_gb": 1.8703951835632324,
+      "memory_after_gb": 1.876075267791748,
+      "memory_peak_gb": 1.8801379203796387,
+      "kv_cache_estimate_gb": 0.00974273681640625,
+      "prompt_target_length": 32,
+      "generation_target_length": 200
+    },
+    {
+      "input_tokens": 128,
+      "output_tokens": 50,
+      "total_time": 3.2672381601296365,
+      "tokens_per_second": 15.303445157489259,
+      "time_per_token": 0.06534476320259273,
+      "memory_before_gb": 1.8703970909118652,
+      "memory_after_gb": 1.8747873306274414,
+      "memory_peak_gb": 1.8798623085021973,
+      "kv_cache_estimate_gb": 0.009465217590332031,
+      "prompt_target_length": 128,
+      "generation_target_length": 50
+    },
+    {
+      "input_tokens": 128,
+      "output_tokens": 100,
+      "total_time": 6.516305159777403,
+      "tokens_per_second": 15.346119855966966,
+      "time_per_token": 0.06516305159777402,
+      "memory_before_gb": 1.8703970909118652,
+      "memory_after_gb": 1.8760275840759277,
+      "memory_peak_gb": 1.880063533782959,
+      "kv_cache_estimate_gb": 0.00966644287109375,
+      "prompt_target_length": 128,
+      "generation_target_length": 100
+    },
+    {
+      "input_tokens": 128,
+      "output_tokens": 200,
+      "total_time": 12.984941773116589,
+      "tokens_per_second": 15.402456437199477,
+      "time_per_token": 0.06492470886558294,
+      "memory_before_gb": 1.8703970909118652,
+      "memory_after_gb": 1.8785080909729004,
+      "memory_peak_gb": 1.8838815689086914,
+      "kv_cache_estimate_gb": 0.013484477996826172,
+      "prompt_target_length": 128,
+      "generation_target_length": 200
+    },
+    {
+      "input_tokens": 512,
+      "output_tokens": 50,
+      "total_time": 3.2490563951432705,
+      "tokens_per_second": 15.38908345042598,
+      "time_per_token": 0.06498112790286541,
+      "memory_before_gb": 1.870405673980713,
+      "memory_after_gb": 1.8832921981811523,
+      "memory_peak_gb": 1.9085049629211426,
+      "kv_cache_estimate_gb": 0.03809928894042969,
+      "prompt_target_length": 512,
+      "generation_target_length": 50
+    },
+    {
+      "input_tokens": 512,
+      "output_tokens": 100,
+      "total_time": 6.4786795801483095,
+      "tokens_per_second": 15.435243981877987,
+      "time_per_token": 0.0647867958014831,
+      "memory_before_gb": 1.870405673980713,
+      "memory_after_gb": 1.8834834098815918,
+      "memory_peak_gb": 1.9085049629211426,
+      "kv_cache_estimate_gb": 0.03809928894042969,
+      "prompt_target_length": 512,
+      "generation_target_length": 100
+    },
+    {
+      "input_tokens": 512,
+      "output_tokens": 200,
+      "total_time": 12.942044251132756,
+      "tokens_per_second": 15.453509207596392,
+      "time_per_token": 0.06471022125566378,
+      "memory_before_gb": 1.870405673980713,
+      "memory_after_gb": 1.8838658332824707,
+      "memory_peak_gb": 1.9085049629211426,
+      "kv_cache_estimate_gb": 0.03809928894042969,
+      "prompt_target_length": 512,
+      "generation_target_length": 200
+    },
+    {
+      "input_tokens": 1023,
+      "output_tokens": 50,
+      "total_time": 3.253042036201805,
+      "tokens_per_second": 15.370228679362265,
+      "time_per_token": 0.0650608407240361,
+      "memory_before_gb": 1.8704171180725098,
+      "memory_after_gb": 1.8852567672729492,
+      "memory_peak_gb": 1.9619035720825195,
+      "kv_cache_estimate_gb": 0.09148645401000977,
+      "prompt_target_length": 1024,
+      "generation_target_length": 50
+    },
+    {
+      "input_tokens": 1023,
+      "output_tokens": 100,
+      "total_time": 6.501286800019443,
+      "tokens_per_second": 15.381570306927689,
+      "time_per_token": 0.06501286800019443,
+      "memory_before_gb": 1.8704171180725098,
+      "memory_after_gb": 1.8854479789733887,
+      "memory_peak_gb": 1.9619035720825195,
+      "kv_cache_estimate_gb": 0.09148645401000977,
+      "prompt_target_length": 1024,
+      "generation_target_length": 100
+    },
+    {
+      "input_tokens": 1023,
+      "output_tokens": 200,
+      "total_time": 13.003720751963556,
+      "tokens_per_second": 15.380213387756738,
+      "time_per_token": 0.06501860375981777,
+      "memory_before_gb": 1.8704171180725098,
+      "memory_after_gb": 1.8858304023742676,
+      "memory_peak_gb": 1.9619035720825195,
+      "kv_cache_estimate_gb": 0.09148645401000977,
+      "prompt_target_length": 1024,
+      "generation_target_length": 200
+    }
+  ],
+  "throughput_tests": [
+    {
+      "batch_size": 1,
+      "total_tokens_generated": 50,
+      "total_time": 3.280117176938802,
+      "throughput_tokens_per_sec": 15.24335787499608,
+      "latency_per_sample": 3.280117176938802,
+      "memory_peak_gb": 1.8743300437927246,
+      "success": true
+    },
+    {
+      "batch_size": 2,
+      "total_tokens_generated": 100,
+      "total_time": 3.3372759870253503,
+      "throughput_tokens_per_sec": 29.96455803738727,
+      "latency_per_sample": 1.6686379935126752,
+      "memory_peak_gb": 1.878260612487793,
+      "success": true
+    },
+    {
+      "batch_size": 4,
+      "total_tokens_generated": 200,
+      "total_time": 3.185787243768573,
+      "throughput_tokens_per_sec": 62.77883132064193,
+      "latency_per_sample": 0.7964468109421432,
+      "memory_peak_gb": 1.8861217498779297,
+      "success": true
+    },
+    {
+      "batch_size": 8,
+      "total_tokens_generated": 400,
+      "total_time": 3.346902033314109,
+      "throughput_tokens_per_sec": 119.51350712345746,
+      "latency_per_sample": 0.4183627541642636,
+      "memory_peak_gb": 1.9018449783325195,
+      "success": true
+    },
+    {
+      "batch_size": 16,
+      "total_tokens_generated": 800,
+      "total_time": 4.275780642870814,
+      "throughput_tokens_per_sec": 187.10033718260854,
+      "latency_per_sample": 0.26723629017942585,
+      "memory_peak_gb": 1.9332895278930664,
+      "success": true
+    },
+    {
+      "batch_size": 32,
+      "total_tokens_generated": 1600,
+      "total_time": 3.365012966096401,
+      "throughput_tokens_per_sec": 475.4810801980616,
+      "latency_per_sample": 0.10515665519051254,
+      "memory_peak_gb": 1.9961800575256348,
+      "success": true
+    }
+  ],
+  "kv_cache_analysis": [
+    {
+      "input_tokens": 30,
+      "output_tokens": 128,
+      "total_time": 8.402028799057007,
+      "tokens_per_second": 15.234415765673875,
+      "time_per_token": 0.06564084999263287,
+      "memory_before_gb": 1.8703947067260742,
+      "memory_after_gb": 1.8742890357971191,
+      "memory_peak_gb": 1.8773884773254395,
+      "kv_cache_estimate_gb": 0.006993770599365234,
+      "sequence_length": 128
+    },
+    {
+      "input_tokens": 30,
+      "output_tokens": 256,
+      "total_time": 16.775415449868888,
+      "tokens_per_second": 15.260426829071516,
+      "time_per_token": 0.06552896660105034,
+      "memory_before_gb": 1.8703947067260742,
+      "memory_after_gb": 1.8774638175964355,
+      "memory_peak_gb": 1.882275104522705,
+      "kv_cache_estimate_gb": 0.01188039779663086,
+      "sequence_length": 256
+    },
+    {
+      "input_tokens": 30,
+      "output_tokens": 512,
+      "total_time": 33.53383146971464,
+      "tokens_per_second": 15.268162854053877,
+      "time_per_token": 0.06549576458928641,
+      "memory_before_gb": 1.8703947067260742,
+      "memory_after_gb": 1.8832049369812012,
+      "memory_peak_gb": 1.8914403915405273,
+      "kv_cache_estimate_gb": 0.021045684814453125,
+      "sequence_length": 512
+    },
+    {
+      "input_tokens": 30,
+      "output_tokens": 1024,
+      "total_time": 66.90980932442471,
+      "tokens_per_second": 15.304183502226776,
+      "time_per_token": 0.06534161066838351,
+      "memory_before_gb": 1.8703947067260742,
+      "memory_after_gb": 1.8851618766784668,
+      "memory_peak_gb": 1.9002447128295898,
+      "kv_cache_estimate_gb": 0.029850006103515625,
+      "sequence_length": 1024
+    },
+    {
+      "input_tokens": 30,
+      "output_tokens": 1296,
+      "total_time": 84.6067773043178,
+      "tokens_per_second": 15.317921817757975,
+      "time_per_token": 0.06528300717925756,
+      "memory_before_gb": 1.8703947067260742,
+      "memory_after_gb": 1.8862013816833496,
+      "memory_peak_gb": 1.9049220085144043,
+      "kv_cache_estimate_gb": 0.03452730178833008,
+      "sequence_length": 2048
+    }
+  ],
+  "batch_optimization": [
+    {
+      "batch_size": 1,
+      "total_tokens_generated": 30,
+      "total_time": 1.9817225392907858,
+      "throughput_tokens_per_sec": 15.138345255303161,
+      "latency_per_sample": 1.9817225392907858,
+      "memory_peak_gb": 1.8738093376159668,
+      "success": true
+    },
+    {
+      "batch_size": 2,
+      "total_tokens_generated": 60,
+      "total_time": 2.0045043458230793,
+      "throughput_tokens_per_sec": 29.93258663919888,
+      "latency_per_sample": 1.0022521729115397,
+      "memory_peak_gb": 1.8772192001342773,
+      "success": true
+    },
+    {
+      "batch_size": 4,
+      "total_tokens_generated": 120,
+      "total_time": 2.0105636180378497,
+      "throughput_tokens_per_sec": 59.684756514748074,
+      "latency_per_sample": 0.5026409045094624,
+      "memory_peak_gb": 1.8840374946594238,
+      "success": true
+    },
+    {
+      "batch_size": 8,
+      "total_tokens_generated": 240,
+      "total_time": 1.9670437308959663,
+      "throughput_tokens_per_sec": 122.01050552683071,
+      "latency_per_sample": 0.2458804663619958,
+      "memory_peak_gb": 1.8976750373840332,
+      "success": true
+    },
+    {
+      "batch_size": 16,
+      "total_tokens_generated": 480,
+      "total_time": 1.9649157230742276,
+      "throughput_tokens_per_sec": 244.28528631701894,
+      "latency_per_sample": 0.12280723269213922,
+      "memory_peak_gb": 1.9249505996704102,
+      "success": true
+    },
+    {
+      "batch_size": 32,
+      "total_tokens_generated": 960,
+      "total_time": 1.9622997296974063,
+      "throughput_tokens_per_sec": 489.2218989134934,
+      "latency_per_sample": 0.06132186655304395,
+      "memory_peak_gb": 1.979501724243164,
+      "success": true
+    },
+    {
+      "batch_size": 64,
+      "total_tokens_generated": 1920,
+      "total_time": 1.949248852673918,
+      "throughput_tokens_per_sec": 984.9948083161391,
+      "latency_per_sample": 0.03045701332302997,
+      "memory_peak_gb": 2.103583812713623,
+      "success": true
+    }
+  ]
+}

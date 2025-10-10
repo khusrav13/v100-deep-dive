@@ -3,6 +3,7 @@ torch
 transformers
 datasets
 accelerate
+vllm
 
 # Profiling and monitoring
 nvidia-ml-py3
